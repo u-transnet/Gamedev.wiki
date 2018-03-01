@@ -7,7 +7,7 @@
 
 ## Основные документы проекта
 
-### Питчи:
+### Концепты:
 1. [SkyWay: СryptoProgressors](https://docs.google.com/document/d/1pdLjQHMfRVJNGcGyRHdzZ8QnykKtZmnu5DIU0HLWRpQ/edit?usp=sharing)
 2. [SkyWay: Asteroid Rush](https://docs.google.com/document/d/1xTEUg3d2MQttTrY6YGm-40yQ_MunlVJbyI0qQX4GBE8/edit?usp=sharing)
 3. [SkyWay: Cities](https://docs.google.com/document/d/1kQCF308LUfZb98par0pYL1Yq9VkppRVqwHSTVjG9cHE/edit?usp=sharing)
