@@ -8,8 +8,11 @@
 ## Основные документы проекта
 
 ### Концепты:
-1. [SkyWay: СryptoProgressors](https://docs.google.com/document/d/1pdLjQHMfRVJNGcGyRHdzZ8QnykKtZmnu5DIU0HLWRpQ/edit?usp=sharing)
-2. [SkyWay: Asteroid Rush](https://docs.google.com/document/d/1xTEUg3d2MQttTrY6YGm-40yQ_MunlVJbyI0qQX4GBE8/edit?usp=sharing)
+1. [SkyWay: СryptoProgressors](https://realtimeboard.com/app/board/o9J_kzlgdBQ=/)
+2. [SkyWay: Asteroid Rush](https://realtimeboard.com/app/board/o9J_kzr93Fs=/)
 3. [SkyWay: Cities](https://docs.google.com/document/d/1kQCF308LUfZb98par0pYL1Yq9VkppRVqwHSTVjG9cHE/edit?usp=sharing)
+4. [SkyWay Planets](https://realtimeboard.com/app/board/o9J_kzruL0M=/)
+5. [SkyWay Pioneers](https://realtimeboard.com/app/board/o9J_kzqgWFM=/)
+6. [SkyWay Pioneers AR](https://docs.google.com/document/d/13RVhQvV2kJXKcIuNSG_dAOkUffFrmGlr-qYR8Y-7-GU/edit?usp=sharing)
 
 
