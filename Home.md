@@ -1,3 +1,5 @@
+[Манифест UT-Gamedev](https://docs.google.com/document/d/1XwquQrpDzw4744zCq3kY5xe-mW05F7LOLdne6w-q6js/edit?usp=sharing)
+
 ## Некоторые ранние документы по проекту
 
 1. [Манифест и концепция проекта](https://drive.google.com/open?id=11Sk2VMlI0M9kjpFsFv1ZITH34eyoFcKSbHnLl5fOxFE)
