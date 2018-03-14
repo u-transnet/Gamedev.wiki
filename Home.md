@@ -17,4 +17,6 @@
 5. [SkyWay Pioneers](https://realtimeboard.com/app/board/o9J_kzqgWFM=/)
 6. [SkyWay Pioneers AR](https://docs.google.com/document/d/13RVhQvV2kJXKcIuNSG_dAOkUffFrmGlr-qYR8Y-7-GU/edit?usp=sharing)
 
+[Система bitKarma (bitRep)](https://docs.google.com/document/d/1EAQED8ZIg7yOUxKrRntPXQrAXrIi80HUpgkqlWVT9ws/edit#heading=h.hxke3cdk0f0u)
+
 
