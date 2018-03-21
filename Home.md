@@ -19,4 +19,4 @@
 
 [Система bitKarma (bitRep)](https://docs.google.com/document/d/1EAQED8ZIg7yOUxKrRntPXQrAXrIi80HUpgkqlWVT9ws/edit#heading=h.hxke3cdk0f0u)
 
-
+[Запись презентации концепций](https://drive.google.com/drive/folders/1taqbbynFOjrD7DvHfw6VE0GYpitYNrab?usp=sharing)
