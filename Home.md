@@ -16,7 +16,10 @@
 4. [SkyWay Planets](https://realtimeboard.com/app/board/o9J_kzruL0M=/)
 5. [SkyWay Pioneers](https://realtimeboard.com/app/board/o9J_kzqgWFM=/)
 6. [SkyWay Pioneers AR](https://docs.google.com/document/d/13RVhQvV2kJXKcIuNSG_dAOkUffFrmGlr-qYR8Y-7-GU/edit?usp=sharing)
+7. [Система bitKarma (bitRep)](https://docs.google.com/document/d/1EAQED8ZIg7yOUxKrRntPXQrAXrIi80HUpgkqlWVT9ws/edit#heading=h.hxke3cdk0f0u)
+8. [Transnet Game](https://docs.google.com/presentation/d/1L4YSbrakR3pgpqNDc53Q78lQftffDY7samaediFwe8U/edit?usp=sharing)
 
-[Система bitKarma (bitRep)](https://docs.google.com/document/d/1EAQED8ZIg7yOUxKrRntPXQrAXrIi80HUpgkqlWVT9ws/edit#heading=h.hxke3cdk0f0u)
+### Записи презентаций:
 
 [Запись представления концепций 20.03.18](https://drive.google.com/drive/folders/1taqbbynFOjrD7DvHfw6VE0GYpitYNrab?usp=sharing)
+[Запись представления Transnet Game 03.04.18](https://drive.google.com/drive/folders/18O03YUfBx-DIYoZT-opysGgE8Z3IAHzH?usp=sharing)
