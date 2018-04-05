@@ -21,6 +21,6 @@
 
 ### Записи презентаций:
 
-[Запись представления концепций 20.03.18](https://drive.google.com/drive/folders/1taqbbynFOjrD7DvHfw6VE0GYpitYNrab?usp=sharing)
+* [Запись представления концепций 20.03.18](https://drive.google.com/drive/folders/1taqbbynFOjrD7DvHfw6VE0GYpitYNrab?usp=sharing)
 
-[Запись представления Transnet Game 03.04.18](https://drive.google.com/drive/folders/18O03YUfBx-DIYoZT-opysGgE8Z3IAHzH?usp=sharing)
+* [Запись представления Transnet Game 03.04.18](https://drive.google.com/drive/folders/18O03YUfBx-DIYoZT-opysGgE8Z3IAHzH?usp=sharing)
